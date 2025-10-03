@@ -1,0 +1,16 @@
+0 Afraid 
+1 Agree
+2 Bad
+3 Become
+4 Doctor
+5 Pain
+6 Pray
+7 Secondary
+8 Skin
+9 Small
+10 Specific
+11 Today
+12 Warn 
+13 Work
+14 You
+15 Stand
